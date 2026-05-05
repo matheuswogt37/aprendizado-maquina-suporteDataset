@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Predição de Prioridade</title>
+</head>
+<body>
+
+    <h2>Classificador de Prioridade</h2>
+
+    <form method="post">
+        <input name="titulo" placeholder="Título"><br><br>
+        <input name="requerente" placeholder="Requerente"><br><br>
+        <input name="categoria" placeholder="Categoria"><br><br>
+        <textarea name="descricao" placeholder="Descrição"></textarea><br><br>
+
+        <button type="submit">Prever</button>
+    </form>
+
+    {% if prediction %}
+        <h3>Prioridade prevista: {{ prediction }}</h3>
+    {% endif %}
+
+</body>
+</html>
